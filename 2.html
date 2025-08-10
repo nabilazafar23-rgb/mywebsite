@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+<style>
+  body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    background-color: #111; 
+    color: #fff;
+    background-image: url('7971.jpg');
+    background-size: cover;       /* poora area cover ho jaye */
+    background-position: center;  /* image center mein ho */
+    background-repeat: no-repeat;
+    }
+/* nav bar */
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 200px;
+        height: 100%;
+        background: #222;
+        text-align: center;
+        padding-top: 10px;
+    }
+
+    .sidebar a {
+        display: block;
+        color: white;
+        padding: 25px;
+        text-decoration: none;
+        font-size: 15px;
+    }
+
+    .sidebar a:hover {
+        background: black;
+    }
+
+    a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px; /* icon aur text ke beech gap */
+  text-decoration: none;
+  color: black;
+  font-weight: 300;
+}
+
+a:hover {
+  color: lightgrey;
+}
+
+a i {
+  font-size: 16px;
+}
+
+
+    /* Main Content Area */
+    #main {
+        margin-left: 160px; /* Sidebar ke baad space */
+        background-color: #111; 
+    }
+    #home{
+    background-image: url('7971.jpg');
+    background-size: cover;       /* poora area cover ho jaye */
+    background-position: center;  /* image center mein ho */
+    background-repeat: no-repeat;
+    }
+    /* Hero Section */
+    header {
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+
+    /* about, project, contact, stats Sections */
+ 
+    #about, #projects,#skills,.stats,#testimonials {
+    max-width: 800px;   /* Fixed width for better readability */
+    margin: 0 auto;      /* Center horizontally */
+    padding: 40px 20px;  /* Inner padding */
+    box-sizing: border-box;
+    font-size: 14px;
+
+}
+
+
+    h2 {
+        font-family: "Montserrat", sans-serif;
+        text-align: center;
+        color: #fff;
+    }
+
+    hr {
+        width: 200px;
+        margin: 10px auto;
+        border: 1px solid #555;
+    }
+
+    /* Skills Section */
+    .skill-bar {
+        background: white;
+        margin: 10px 0;
+        height: 25px;
+        width: 100%;
+    }
+
+    .skill-fill {
+        height: 25px;
+        background: #555;
+    }
+
+    /* Stats Section */
+    .stats {
+        display: flex;
+        justify-content: space-around;
+        background: #ccc;
+        color: #000;
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    .projects-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 15px; /* gap between images */
+  max-width: 900px; /* container max width */
+  margin: auto; /* center horizontally */
+  padding: 20px;
+}
+
+.projects-gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  object-fit: cover;
+}
+
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 40px;
+        background: #000;
+        color: #888;
+        width: 100%;
+    }
+
+</style>
+</head>
+<body>
+
+<!-- navbar -->
+<nav class="sidebar">
+  <a href="#home"><i class="fas fa-home"></i> HOME</a>
+<a href="#about"><i class="fas fa-user"></i> ABOUT</a>
+<a href="#skills"><i class="fas fa-code"></i> SKILLS</a>
+<a href="#projects"><i class="fas fa-briefcase"></i> PROJECTS</a>
+<a href="#plan"><i class="fas fa-handshake"></i> HIRE ME</a>
+<a href="#testimonials"><i class="fas fa-comments"></i> TESTIMONALS</a>
+<a href="#contact"><i class="fas fa-envelope"></i> CONTACT</a>
+
+</nav>
+
+<!-- Main Content -->
+<div id="main">
+
+    <!-- Hero Section -->
+    <header id="home">
+        <h1 style="font-size: 60px;">I'm Nabila Zafar</h1>
+        <p style="font-size: 15px; color: white;">UI/UX Designer & Front-End Enthusiast</p>  
+        <p style="font-size: 15px; color: #888;">I craft user-friendly designs that bring ideas to life.</p>
+        <br><br>
+<div class = circle>
+        <img src="nabila.jpg" alt="My Photo" style="width:300px; height:300px; border-radius:50%; object-fit:cover;">
+    <br>
+    </div>
+    </header>
+
+    <!-- About Section -->
+     <br>
+    <section id="about">
+        <h2>About Me</h2>
+        <hr>
+        <br>
+        <p  style="color: #888; line-height: 1.6; margin-bottom: 1em;"> Hi! I’m Nabila Zafar, a passionate UI/UX Designer and Front-End Enthusiast based in Lahore. I specialize in crafting intuitive and engaging digital experiences by blending user-centered design principles with clean, efficient front-end code.
+With a strong foundation in design tools like Figma, Photoshop, and Illustrator, coupled with hands-on experience in HTML, CSS, and JavaScript, I bridge the gap between creativity and functionality. I believe good design is not just about aesthetics but also about solving real problems and making users’ lives easier.
+I’m always eager to learn, collaborate, and push the boundaries of design and development to create impactful, user-friendly products.
+        </p>
+        </section>
+        <section id="skills">
+        <h2>My Skills</h2>
+        <hr>
+          <br>
+        <p style=" color: #888;">Graphic Designing</p>
+        <div class="skill-bar"><div class="skill-fill" style="width:95%;"></div></div>
+        <p style=" color: #888;">Web Design</p>
+        <div class="skill-bar"><div class="skill-fill" style="width:85%;"></div></div>
+        <p style=" color: #888;">UI/UX Designing</p>
+        <div class="skill-bar"><div class="skill-fill" style="width:80%;"></div></div>
+        <br> <br><br>
+        <h2>Tools I Use</h2>
+        <hr>
+        <br>
+        <ul>
+            <li style=" color: #888;">Figma</li>
+            <br>
+            <li style=" color: #888;">Adobe Photoshop</li>
+            <br>
+            <li style=" color: #888;">Illustrator</li>
+            <br>
+            <li style=" color: #888;">Visual Studio Code</li>
+        </ul>
+    </section>
+    <section id="projects">
+        <h2>Projects</h2>
+        <hr>
+        <br><br>
+        <ol>
+            <li ><b>Modern Portfolio Website</b></li>
+                <p style=" color: #888;">A responsive personal portfolio built with HTML, CSS, and clean UI/UX principles.</p>
+            <br>
+            <li ><b>Mobile App UI Concept</b></li>
+            <p style=" color: #888;">sleek and minimal app design prototype created in Figma focusing on user flow and accessibility.</p>
+            <br>
+            <li ><b>Landing Page</b></li>
+                <p style=" color: #888;">Designed and developed a landing page with a user-friendly layout and high conversion focus.</p>
+        </ol>
+<br><br>
+        <div class="projects-gallery">
+  <img src="1.png" alt="Project 1">
+  <img src="2.jpg" alt="Project 2">
+  <img src="3.png" alt="Project 3">
+  <img src="4.jpg" alt="Project 4">
+  <img src="5.jpg" alt="Project 5">
+  <img src="6.jpg" alt="Project 6">
+</div>
+
+    </section>
+<br>
+    <!-- Stats Section -->
+    <div class="stats">
+        <div style="font-size: 18px;"><strong>11+</strong><br>Partners</div>
+        <div style="font-size: 18px;"><strong>55+</strong><br>Projects Done</div>
+        <div style="font-size: 18px;"><strong>89+</strong><br>Happy Clients</div>
+        <div style="font-size: 18px;"><strong>150+</strong><br>Meetings</div>
+    </div>
+<br><br><br><br>
+<section id="plan">
+<div class="price">
+    <h2>Price Plan</h2>
+<hr>
+<br><br><br>
+<div class="pricing-container">
+  <div class="pricing-card basic">
+    <h2 class="plan-name">Basic</h2>
+    <ul class="features-list">
+      <li>Responsive Static Websites</li>
+      <li>Basic Wireframes & Mockups</li>
+      <li>2 Revisions</li>
+      <li>7 Days delivery</li>
+    </ul>
+    <div class="price">
+      <h3>$10</h3>
+      <span>per month</span>
+    </div>
+    <button class="btn-signup">Sign Up</button>
+  </div>
+
+  <div class="pricing-card pro">
+    <h2 class="plan-name">Pro</h2>
+    <ul class="features-list">
+      <li>Dynamic, Interactive Websites</li>
+      <li>Full UI/UX Design + Prototyping</li>
+      <li>Unlimited Revisions</li>
+      <li>3 Dayst delivery</li>
+    </ul>
+    <div class="price">
+      <h3>$25</h3>
+      <span>per month</span>
+    </div>
+    <button class="btn-signup">Sign Up</button>
+  </div>
+</div>
+</div>
+</section>
+<br>
+
+<section id="testimonials">
+  <h2>Testimonials</h2>
+  <hr>
+  <br><br>
+  <div class="testimonials-container">
+
+    <div class="testimonial-card">
+      <p>"Nabila's design skills transformed our website. Highly recommended!"</p>
+      <h4>- Sarah Khan</h4>
+      <i class="fas fa-quote-left quote-icon"></i>
+    </div>
+
+    <div class="testimonial-card">
+      <p>"Creative, punctual, and professional. Loved working with Nabila."</p>
+      <h4>- Ali Raza</h4>
+      <i class="fas fa-quote-left quote-icon"></i>
+    </div>
+
+    <div class ="testimonial-card">
+      <p>"Her UI/UX expertise helped increase our user engagement by 30%."</p>
+      <h4>- Fatima Ahmed</h4>
+      <i class="fas fa-quote-left quote-icon"></i>
+    </div>
+
+  </div>
+</section>
+
+<div id="contact" class="contact-section">
+  <h2>Contact Me</h2>
+  <hr class="divider">
+  <br>
+  <p>Let's get in touch. Send me a message:</p>
+
+  <form action="/action_page.php" target="_blank" class="contact-form">
+    <input type="text" placeholder="Name" name="Name" required>
+    <input type="email" placeholder="Email" name="Email" required>
+    <input type="text" placeholder="Subject" name="Subject" required>
+    <textarea placeholder="Message" name="Message" required></textarea>
+    <button type="submit"><i class="fa fa-paper-plane"></i> SEND MESSAGE</button>
+  </form>
+</div>
+
+<!-- Footer -->
+<footer>
+<p>© 2025 Nabila Zafar | All Rights Reserved</p>
+</footer>
+</div>
+</body>
+</html>

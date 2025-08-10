@@ -1,0 +1,225 @@
+
+
+.pricing-container {
+  display: flex;
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 16px;
+  justify-content: center;
+  flex-wrap: nowrap; /* cards wrap na ho */
+}
+
+.pricing-card {
+  flex: 0 0 350px; /* fixed width for each card */
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  text-align: center;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  position: relative;
+}
+
+/* Hover effect on entire card except button */
+.pricing-card:hover {
+  background-color: #d3d3d3; /* light grey */
+  color: black;
+  cursor: pointer;
+}
+
+/* Keep button unaffected by card hover */
+.pricing-card:hover .btn-signup {
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* Plan name */
+.plan-name {
+  background-color: green;
+  color: white;
+  font-size: 28px;
+  padding: 20px 0;
+  margin: 0 0 16px 0;
+  border-radius: 5px 5px 0 0;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+/* Keep plan name consistent on hover */
+.pricing-card:hover .plan-name {
+  background-color: green;
+  color: white;
+}
+
+/* Features list */
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  background-color: transparent;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+.features-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #bbb;
+  font-size: 16px;
+  color: inherit;
+}
+
+/* Price styling */
+.price {
+  margin-bottom: 20px;
+  color: inherit;
+}
+
+.price h3 {
+  margin: 0;
+  font-size: 36px;
+  color: inherit;
+}
+
+.price span {
+  color: #555;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.pricing-card:hover .price span {
+  color: #333;
+}
+
+/* Button styles */
+.btn-signup {
+  background-color: black;
+  color: white;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+  border: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+/* Differentiate the two plans colors */
+.pricing-card.basic .plan-name {
+  background-color: #333;
+}
+
+.pricing-card.pro .plan-name {
+  background-color: #555;
+}
+
+
+
+.contact-section {
+  padding: 64px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #bbb;
+  border-radius: 8px;
+}
+
+.contact-section h2 {
+  color: white;
+  margin-bottom: 8px;
+}
+
+.divider {
+  width: 200px;
+  border: 1px solid #bbb;
+  opacity: 0.5;
+  margin: 0 auto 24px auto;
+}
+
+
+/* Form styling */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 16px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 2px;
+  font-size: 16px;
+  resize: vertical;
+}
+
+.contact-form textarea {
+  height: 100px;
+}
+
+.contact-form button {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: white;
+  color: black;
+}
+
+.contact-form i {
+  margin-right: 8px;
+}
+.testimonials {
+  background: #000;  /* black background */
+  padding: 50px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #eee;       /* light text for contrast */
+}
+
+
+
+.testimonials-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.testimonial-card {
+  background: #1a1a1a;   /* dark gray card */
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(255,255,255,0.1);
+  width: 300px;
+  position: relative;
+  color: #ddd;
+}
+
+.testimonial-card p {
+  font-style: italic;
+  color: #ccc;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.testimonial-card h4 {
+  color: #00bfff; /* bright blue for names */
+  font-weight: 600;
+}
+
+.quote-icon {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-size: 30px;
+  color: #00bfff;
+  opacity: 0.15;
+}
+
